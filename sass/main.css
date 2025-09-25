@@ -1,0 +1,110 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  background-color: black;
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+}
+.container .todo-app {
+  background-color: rgba(255, 255, 255, 0.18);
+  width: 50%;
+  margin-block: 9rem;
+  border-radius: 2rem;
+  padding: 2rem 4rem;
+}
+.container .todo-app h2 {
+  font-size: 3rem;
+  color: rgba(255, 255, 255, 0.922);
+  font-family: "Courier New", Courier, monospace;
+  margin-bottom: 2rem;
+}
+.container .todo-app .row {
+  width: 100%;
+  background-color: white;
+  justify-self: center;
+  display: flex;
+  justify-content: space-between;
+  border-radius: 3rem;
+}
+.container .todo-app .row input {
+  border: none;
+  padding-left: 1rem;
+  outline: none;
+  border-radius: 2rem 0 0 2rem;
+}
+.container .todo-app .row button {
+  height: 100%;
+  background-color: goldenrod;
+  border: none;
+  padding: 0.8rem 2rem;
+  border-radius: 0 2rem 2rem 0;
+  color: rgba(255, 255, 255, 0.815);
+  font-weight: 700;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+.container .todo-app ul {
+  margin-top: 2rem;
+  margin-left: 3rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+.container .todo-app ul li {
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.815);
+  cursor: pointer;
+  position: relative;
+  align-items: center;
+}
+.container .todo-app ul li span {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: goldenrod;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s;
+}
+.container .todo-app ul li span:hover {
+  transform: scale(1.5);
+  color: gold;
+}
+.container .todo-app ul li::before {
+  content: "";
+  position: absolute;
+  height: 1.5rem;
+  width: 1.5rem;
+  border-radius: 50%;
+  background-image: url("./../images/unchecked-10.png");
+  background-size: cover;
+  background-color: rgba(255, 255, 255, 0.66);
+  top: 0px;
+  left: -2.2rem;
+  top: -0.2rem;
+  background-position: center;
+}
+.container .todo-app ul li.checked {
+  text-decoration: line-through;
+  opacity: 0.5;
+}
+.container .todo-app ul li.checked::before {
+  background-image: url("./../images/checked.png");
+  background-position: center;
+  background-color: transparent;
+}
+.container .todo-app #efficiency {
+  display: flex;
+  color: gold;
+  gap: 0.4rem;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-top: 2rem;
+}/*# sourceMappingURL=main.css.map */
